@@ -1,0 +1,16 @@
+:root{--tinta:#17241d;--verde:#0f5c43;--papel:#f3f0e7;--naranja:#e8551f}
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--papel)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw}
+.marca{font-weight:700;font-size:22px;letter-spacing:-.02em}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--verde);color:#fff;text-decoration:none;font-weight:600}
+.tapa{padding:9vh 6vw 11vh;background:var(--verde);color:var(--papel)}
+h1{font-size:clamp(44px,8vw,104px);line-height:.98;letter-spacing:-.045em}
+.tapa p{max-width:34ch;margin-top:24px;font-size:20px}
+.precios{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));padding:0 6vw}
+article{padding:40px 24px 40px 0;border-bottom:1px solid #cfcabb}
+article h2{font-size:20px}
+article p:nth-of-type(1){font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1.2;margin-top:6px}
+.fuerte p:nth-of-type(1){color:var(--naranja)}
+.turno{padding:56px 6vw 80px}.turno h2{font-size:32px;letter-spacing:-.02em;margin-bottom:8px}
+.dato{margin-top:28px;font-size:15px;color:#5b655f}
